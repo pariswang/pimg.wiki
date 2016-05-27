@@ -28,4 +28,4 @@ _METHOD: GET_
 /_app/libs/File.class.php 文件操作  
 /_app/libs/Image/ 图片处理  
 /_app/libs/Image/Abstract.class.php 图片处理虚类  
-/_app/libs/plugins/ 插件目录  
+/_app/plugins/ 插件目录  
